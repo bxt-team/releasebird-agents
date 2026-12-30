@@ -1,0 +1,44 @@
+{
+  "name": "releasebird",
+  "version": "1.0.0",
+  "description": "Work in Releasebird from your AI agent: answer support conversations, write release notes and help articles, and review ideas and feedback.",
+  "author": {
+    "name": "Releasebird",
+    "url": "https://www.releasebird.com"
+  },
+  "homepage": "https://www.releasebird.com/mcp",
+  "repository": "https://github.com/bxt-team/releasebird-agents",
+  "keywords": [
+    "releasebird",
+    "support",
+    "release-notes",
+    "changelog",
+    "knowledge-base",
+    "feedback",
+    "mcp"
+  ],
+  "mcpServers": "./codex.mcp.json",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Releasebird",
+    "shortDescription": "Support inbox, release notes and help articles",
+    "longDescription": "Work in Releasebird from your AI agent: answer support conversations, write release notes and help articles, and review ideas and feedback. Agents work with drafts; sending and publishing need a permission you grant when connecting.",
+    "developerName": "Releasebird",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://www.releasebird.com",
+    "supportURL": "https://www.releasebird.com/contact",
+    "privacyPolicyURL": "https://www.releasebird.com/privacy-policy",
+    "termsOfServiceURL": "https://www.releasebird.com/terms-conditions",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png",
+    "defaultPrompt": [
+      "Which customer conversations are waiting for a reply? Draft answers.",
+      "Write release notes for the changes since the last tag, as a draft.",
+      "What do customers ask for most in ideas and feedback?"
+    ]
+  }
+}

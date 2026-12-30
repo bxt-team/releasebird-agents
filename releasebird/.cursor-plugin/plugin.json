@@ -1,0 +1,25 @@
+{
+  "name": "releasebird",
+  "version": "1.0.0",
+  "description": "Work in Releasebird from your AI agent: answer support conversations, write release notes and help articles, and review ideas and feedback.",
+  "author": {
+    "name": "Releasebird"
+  },
+  "homepage": "https://www.releasebird.com/mcp",
+  "repository": "https://github.com/bxt-team/releasebird-agents",
+  "license": "MIT",
+  "keywords": [
+    "releasebird",
+    "support",
+    "release-notes",
+    "changelog",
+    "knowledge-base",
+    "feedback",
+    "mcp"
+  ],
+  "displayName": "Releasebird",
+  "logo": "assets/logo.png",
+  "category": "integrations",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "releasebird",
+  "owner": {
+    "name": "Releasebird"
+  },
+  "metadata": {
+    "description": "Releasebird for Cursor",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "releasebird",
+      "source": "./releasebird",
+      "description": "Work in Releasebird from your AI agent: answer support conversations, write release notes and help articles, and review ideas and feedback."
+    }
+  ]
+}

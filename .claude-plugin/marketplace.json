@@ -1,0 +1,18 @@
+{
+  "name": "releasebird",
+  "owner": {
+    "name": "Releasebird",
+    "url": "https://www.releasebird.com"
+  },
+  "metadata": {
+    "description": "Releasebird for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "releasebird",
+      "source": "./releasebird",
+      "description": "Work in Releasebird from your AI agent: answer support conversations, write release notes and help articles, and review ideas and feedback.",
+      "category": "productivity"
+    }
+  ]
+}

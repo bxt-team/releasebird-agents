@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "releasebird": {
+      "type": "http",
+      "url": "https://mcp.releasebird.com"
+    }
+  }
+}

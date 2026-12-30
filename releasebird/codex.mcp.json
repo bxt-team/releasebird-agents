@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "releasebird": {
+      "url": "https://mcp.releasebird.com",
+      "oauth_resource": "https://mcp.releasebird.com"
+    }
+  }
+}

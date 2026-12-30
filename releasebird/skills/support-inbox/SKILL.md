@@ -5,7 +5,7 @@ description: "Work the Releasebird support inbox: find conversations waiting for
 
 # Support inbox
 
-1. `list_conversations` (with `unread_only` for new ones), then `get_conversation` for each one that matters. Reading marks a conversation as read, so only open those the user asked about.
+1. `list_conversations` (with `unread_only` for new ones), then `get_conversation` for each one that matters.
 2. Look for the answer before writing it: `list_articles` and `get_article` for documented behavior. If you don't know, say so in an internal note instead of guessing.
 3. Reply in the customer's language. Save it with `draft_reply`; a person reviews and sends it in Releasebird.
 4. Use `add_internal_note` for findings meant for the team only, such as a suspected cause or a link to code.

@@ -1,6 +1,6 @@
 {
   "name": "releasebird",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Work in Releasebird from your AI agent: answer support conversations, write release notes and help articles, and review ideas and feedback.",
   "author": {
     "name": "Releasebird"
